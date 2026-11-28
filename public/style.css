@@ -76,7 +76,7 @@ body {
   justify-content: center;
   min-height: 100vh;
   background-color: var(--bodyBackgroundColor);
-  background-image: url("/images/halloween_background.jpg");
+  background-image: url("/images/light_mode.jpg");
   padding: 2rem;
   margin: 0;
 }
@@ -99,10 +99,8 @@ header {
   padding: 1rem;
 }
 
-.header-logo img{
-
+.header-logo img {
 }
-
 
 /* SIDEBAR STYLING */
 .sidebar-section-title {
@@ -211,5 +209,3 @@ footer {
   align-items: center;
   float: right;
 }
-
-
