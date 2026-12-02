@@ -76,7 +76,10 @@ body {
   justify-content: center;
   min-height: 100vh;
   background-color: var(--bodyBackgroundColor);
-  background-image: url("/images/light_mode.jpg");
+  background-image: url("./images/light_mode.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   padding: 2rem;
   margin: 0;
 }
